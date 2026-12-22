@@ -1,0 +1,4 @@
+Inorder nakon inserta:
+86 65 61 61 61 43 38 33 25 23 
+Inorder nakon replacea:
+410 226 0 61 165 0 372 0 56 0 
